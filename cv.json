@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "emailPrimary": "kyrylo.sukhorukov.26@kse.org.ua",
+    "emailSecondary": "sukhorukov.kyrylo@gmail.com",
+    "phone": "+380 96 974 72 56",
+    "telegram": "kqueney",
+    "github": "https://github.com/sukhorukovkyrylo",
+    "codeforces": "",
+    "linkedin": ""
+  },
+  "ua": {
+    "ui": {
+      "sourceTag": "Джерело даних: cv.json",
+      "interests": "Академічні та дослідницькі інтереси",
+      "education": "Освіта",
+      "scholarships": "Гранти та стипендії",
+      "awards": "Олімпіади та академічні відзнаки",
+      "experience": "Викладацький та університетський досвід",
+      "projects": "Проєкти та хакатони",
+      "skills": "Технічні навички та мови",
+      "filterAll": "Усі",
+      "filterIcpc": "ICPC",
+      "filterOlympiad": "Олімпіади",
+      "searchPlaceholder": "Пошук відзнак...",
+      "copied": "Скопійовано",
+      "themeBtn": "Тема",
+      "printBtn": "PDF / Друк",
+      "editBtn": "Генератор CV",
+      "drawerTitle": "CV Generator (Редактор cv.json)",
+      "drawerSubtitle": "Змінюйте дані для поточної мови та завантажте оновлений файл cv.json",
+      "downloadJson": "Завантажити cv.json",
+      "reloadFromFile": "Скинути до cv.json",
+      "footerNote": "Дані завантажуються з cv.json • Розділена архітектура (HTML / CSS / JS / JSON)"
+    },
+    "profile": {
+      "name": "Кирило Сухоруков",
+      "headline": "Бакалавр «Програмна інженерія» • Київська Школа Економіки (KSE)",
+      "location": "Київ, Україна"
+    },
+    "interests": [
+      "Алгоритми та структури даних",
+      "Комбінаторна оптимізація",
+      "Дискретна математика",
+      "Теорія чисел",
+      "Штучний інтелект та машинне навчання",
+      "Програмна інженерія"
+    ],
+    "education": [
+      {
+        "institution": "Київська Школа Економіки (KSE)",
+        "degree": "Бакалавр за спеціальністю «Програмна інженерія»",
+        "period": "Вер 2026 – Чер 2030 (очікувано)",
+        "details": "Навчання на повному академічному гранті (100% покриття вартості навчання та часткове покриття проживання) від Благодійного фонду KSE."
+      },
+      {
+        "institution": "Ліцей (м. Дніпро, Україна)",
+        "degree": "Повна загальна середня освіта",
+        "period": "Випуск: Чер 2026",
+        "details": "Середній бал атестата: 4.4 / 5.0; результати НМТ: Математика — 200/200."
+      }
+    ],
+    "scholarships": [
+      {
+        "title": "Грант Благодійного фонду Київської Школи Економіки",
+        "period": "Вер 2026 – Чер 2030",
+        "description": "Повне покриття навчання (1–4 курси) та часткове покриття проживання за високі академічні й олімпіадні досягнення."
+      },
+      {
+        "title": "Стипендія Фонду Президента України",
+        "period": "Вер 2026 – Сер 2027",
+        "description": "Персональна академічна стипендія за призові місця на всеукраїнських учнівських олімпіадах."
+      },
+      {
+        "title": "Обласна стипендія Дніпропетровської області",
+        "period": "Вер 2026 – Гру 2026",
+        "description": "Призначена за видатні результати в олімпіадному русі."
+      }
+    ],
+    "awards": [
+      {
+        "title": "Почесна відзнака (Honorable Mention), півфінал першості світу ICPC SEERC",
+        "subtitle": "Регіональний етап по Південно-Східній Європі; учасник фіналу України з ICPC",
+        "period": "Гру 2026",
+        "badge": "Honorable Mention",
+        "badgeType": "honor",
+        "category": "icpc"
+      },
+      {
+        "title": "Срібна медаль, 1/4 фіналу першості світу ICPC (Україна, Північ)",
+        "subtitle": "Регіональний чвертьфінал студентської першості світу зі спортивного програмування",
+        "period": "Жов 2026",
+        "badge": "Срібло",
+        "badgeType": "silver",
+        "category": "icpc"
+      },
+      {
+        "title": "Срібна медаль, 1/8 фіналу першості світу ICPC (Україна, м. Київ)",
+        "subtitle": "Кваліфікаційний етап студентської першості світу зі спортивного програмування",
+        "period": "Жов 2026",
+        "badge": "Срібло",
+        "badgeType": "silver",
+        "category": "icpc"
+      },
+      {
+        "title": "Бронзова медаль, Всеукраїнська олімпіада з інформатики",
+        "subtitle": "Фінальний (державний) етап, 11 клас",
+        "period": "Тра 2026",
+        "badge": "Бронза",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "Бронзова медаль, Олімпіада Київської Школи Економіки зі спортивного програмування",
+        "subtitle": "Відкрита олімпіада KSE з алгоритмічного програмування",
+        "period": "Тра 2026",
+        "badge": "Бронза",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "Фіналіст Всеукраїнської олімпіади з математики",
+        "subtitle": "Учасник фінального (державного) етапу, 11 клас",
+        "period": "Бер 2026",
+        "badge": "Фіналіст",
+        "badgeType": "honor",
+        "category": "olympiad"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Ментор (Peer Tutor) курсу «Вступ до математики»",
+        "organization": "Київська Школа Економіки (KSE)",
+        "period": "Жов 2026 – Гру 2026",
+        "bullets": [
+          "Проводив регулярні академічні консультації та розбори задач для студентів 1-го курсу, які потребували додаткової підтримки з вищої математики.",
+          "Структурував теоретичний матеріал і допомагав студентам у підготовці до проміжних та фінальних оцінювань."
+        ]
+      },
+      {
+        "role": "Асистент бібліотекаря",
+        "organization": "Бібліотека Київської Школи Економіки",
+        "period": "Лис 2026 – Гру 2026",
+        "bullets": [
+          "Систематизував облік книжкового фонду та формував аналітичну звітність щодо нових надходжень для донорів університету."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Competitive Programming Archive & Solutions",
+        "tech": "C++, Algorithms, Data Structures",
+        "link": "https://github.com/sukhorukovkyrylo",
+        "description": "Репозиторій із реалізаціями алгоритмів (графи, динамічне програмування, теорія чисел) та розв'язками олімпіадних задач ICPC, Codeforces, CSES."
+      }
+    ],
+    "skills": [
+      {
+        "category": "Мови програмування",
+        "items": "C++, Python, C#, SQL, HTML/CSS/JavaScript"
+      },
+      {
+        "category": "Алгоритми та математика",
+        "items": "Теорія графів, динамічне програмування, комбінаторика, теорія чисел, лінійна алгебра"
+      },
+      {
+        "category": "Інструменти та середовища",
+        "items": "Git, GitHub, Linux, Docker, CLion, PyCharm"
+      },
+      {
+        "category": "Володіння мовами",
+        "items": "Українська (рідна), Англійська (Upper-Intermediate / B2)"
+      }
+    ]
+  },
+  "en": {
+    "ui": {
+      "sourceTag": "Data source: cv.json",
+      "interests": "Academic & Research Interests",
+      "education": "Education",
+      "scholarships": "Scholarships & Grants",
+      "awards": "Honors & Academic Competitions",
+      "experience": "Teaching & Institutional Experience",
+      "projects": "Projects & Hackathons",
+      "skills": "Technical Skills & Languages",
+      "filterAll": "All",
+      "filterIcpc": "ICPC",
+      "filterOlympiad": "Olympiads",
+      "searchPlaceholder": "Search awards...",
+      "copied": "Copied",
+      "themeBtn": "Theme",
+      "printBtn": "PDF / Print",
+      "editBtn": "CV Generator",
+      "drawerTitle": "CV Generator (cv.json Editor)",
+      "drawerSubtitle": "Edit fields for the active language and export an updated cv.json file",
+      "downloadJson": "Download cv.json",
+      "reloadFromFile": "Reset to cv.json",
+      "footerNote": "Powered by cv.json • Decoupled Architecture (HTML / CSS / JS / JSON)"
+    },
+    "profile": {
+      "name": "Kyrylo Sukhorukov",
+      "headline": "B.Sc. in Software Engineering • Kyiv School of Economics (KSE)",
+      "location": "Kyiv, Ukraine"
+    },
+    "interests": [
+      "Algorithms & Data Structures",
+      "Combinatorial Optimization",
+      "Discrete Mathematics",
+      "Number Theory",
+      "Artificial Intelligence & Machine Learning",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "institution": "Kyiv School of Economics (KSE)",
+        "degree": "B.Sc. in Software Engineering",
+        "period": "Sep 2026 – Expected Jun 2030",
+        "details": "Full-tuition merit scholar (100% tuition coverage and partial housing support) funded by the KSE Charitable Foundation."
+      },
+      {
+        "institution": "High School / Lyceum (Dnipro, Ukraine)",
+        "degree": "Complete General Secondary Education",
+        "period": "Graduated Jun 2026",
+        "details": "Cumulative GPA: 4.4 / 5.0; Ukrainian National Multi-Subject Test (NMT): Mathematics — 200/200."
+      }
+    ],
+    "scholarships": [
+      {
+        "title": "KSE Charitable Foundation Full Merit Grant",
+        "period": "Sep 2026 – Jun 2030",
+        "description": "Awarded 100% tuition coverage for all four years of undergraduate study and partial housing support based on academic and olympiad excellence."
+      },
+      {
+        "title": "Presidential Fund of Ukraine Scholarship",
+        "period": "Sep 2026 – Aug 2027",
+        "description": "Merit-based national scholarship awarded for top performance at All-Ukrainian academic olympiads."
+      },
+      {
+        "title": "Dnipropetrovsk Regional Academic Scholarship",
+        "period": "Sep 2026 – Dec 2026",
+        "description": "Awarded for outstanding regional and national achievements in competitive academic olympiads."
+      }
+    ],
+    "awards": [
+      {
+        "title": "Honorable Mention, ICPC Southeastern European Regional Contest (SEERC)",
+        "subtitle": "Regional semifinals; also qualified for and competed in the ICPC Ukrainian National Final",
+        "period": "Dec 2026",
+        "badge": "Honorable Mention",
+        "badgeType": "honor",
+        "category": "icpc"
+      },
+      {
+        "title": "Silver Medal, ICPC Northern Ukraine Quarterfinals (1/4 Final)",
+        "subtitle": "International Collegiate Programming Contest regional quarterfinals",
+        "period": "Oct 2026",
+        "badge": "Silver",
+        "badgeType": "silver",
+        "category": "icpc"
+      },
+      {
+        "title": "Silver Medal, ICPC Ukraine Qualification Round (1/8 Final, Kyiv)",
+        "subtitle": "International Collegiate Programming Contest regional qualification stage",
+        "period": "Oct 2026",
+        "badge": "Silver",
+        "badgeType": "silver",
+        "category": "icpc"
+      },
+      {
+        "title": "Bronze Medal, All-Ukrainian Olympiad in Informatics",
+        "subtitle": "National Final Stage (Grade 11)",
+        "period": "May 2026",
+        "badge": "Bronze",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "Bronze Medal, KSE Competitive Programming Olympiad",
+        "subtitle": "Kyiv School of Economics open algorithmic programming competition",
+        "period": "May 2026",
+        "badge": "Bronze",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "National Finalist, All-Ukrainian Olympiad in Mathematics",
+        "subtitle": "Participant in the National Final Stage (Grade 11)",
+        "period": "Mar 2026",
+        "badge": "Finalist",
+        "badgeType": "honor",
+        "category": "olympiad"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Peer Tutor — Introduction to Mathematics",
+        "organization": "Kyiv School of Economics (KSE)",
+        "period": "Oct 2026 – Dec 2026",
+        "bullets": [
+          "Led regular academic support sessions and problem-solving workshops for first-year undergraduate students.",
+          "Clarified foundational mathematical concepts and assisted students in preparing for midterms and final assessments."
+        ]
+      },
+      {
+        "role": "Library Assistant",
+        "organization": "Kyiv School of Economics Library",
+        "period": "Nov 2026 – Dec 2026",
+        "bullets": [
+          "Maintained structured book inventory records and compiled institutional catalog reports for university donors."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Competitive Programming Archive & Solutions",
+        "tech": "C++, Algorithms, Data Structures",
+        "link": "https://github.com/sukhorukovkyrylo",
+        "description": "Curated repository of algorithmic implementations (graphs, dynamic programming, number theory) and solutions for ICPC, Codeforces, and CSES."
+      }
+    ],
+    "skills": [
+      {
+        "category": "Programming Languages",
+        "items": "C++, Python, C#, SQL, HTML/CSS/JavaScript"
+      },
+      {
+        "category": "Algorithms & Mathematics",
+        "items": "Graph Theory, Dynamic Programming, Combinatorics, Number Theory, Linear Algebra"
+      },
+      {
+        "category": "Tools & Environments",
+        "items": "Git, GitHub, Linux, Docker, CLion, PyCharm"
+      },
+      {
+        "category": "Languages",
+        "items": "Ukrainian (Native), English (Upper-Intermediate / B2)"
+      }
+    ]
+  }
+}
