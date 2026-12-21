@@ -9,13 +9,10 @@
 </head>
 <body>
 
-  <!-- Top Navigation & Generator Controls -->
+  <!-- Top Controls -->
   <header class="topbar no-print">
     <div class="topbar-inner">
-      <div class="brand-tag">
-        <span class="status-dot" id="statusDot"></span>
-        <span id="sourceTag">cv.json</span>
-      </div>
+      <div class="topbar-name" id="topbarName"></div>
       <div class="toolbar-actions">
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button type="button" class="lang-btn active" data-lang="ua">UA</button>
@@ -29,13 +26,9 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           <span>vCard</span>
         </button>
-        <button type="button" class="btn" id="printBtn" title="Export clean A4 PDF">
+        <button type="button" class="btn btn-primary" id="printBtn" title="Export clean A4 PDF">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           <span id="printLabel">PDF / Print</span>
-        </button>
-        <button type="button" class="btn btn-primary" id="openEditorBtn">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-          <span id="editLabel">CV Generator</span>
         </button>
       </div>
     </div>
@@ -43,49 +36,11 @@
 
   <!-- Main Interactive CV Canvas -->
   <main class="container">
-    <div id="fallbackBanner" class="fallback-banner no-print" hidden>
-      <div>
-        <strong>Локальний режим (file://):</strong> браузер заблокував автоматичне читання <code>cv.json</code>. Запустіть локальний сервер (<code>python3 -m http.server</code>) або виберіть файл <code>cv.json</code> вручну:
-      </div>
-      <label class="btn btn-primary btn-sm" style="cursor:pointer;">
-        Вибрати cv.json
-        <input type="file" id="fallbackFileInput" accept=".json" hidden />
-      </label>
-    </div>
-
     <article class="cv-sheet" id="cvRoot"></article>
-    <footer class="cv-footer no-print" id="cvFooter"></footer>
   </main>
 
   <!-- Toast Notification -->
   <div class="toast" id="toast"></div>
-
-  <!-- Slide-over Pure CV Generator Drawer -->
-  <div class="drawer-backdrop no-print" id="editorBackdrop">
-    <aside class="drawer" aria-label="CV Generator Studio">
-      <div class="drawer-header">
-        <div>
-          <div class="drawer-title" id="drawerTitle">CV Generator (cv.json Editor)</div>
-          <div class="drawer-subtitle" id="drawerSubtitle">Змінюйте дані для поточної мови та завантажте оновлений файл cv.json</div>
-        </div>
-        <button type="button" class="btn btn-sm" id="closeEditorBtn">✕</button>
-      </div>
-      <div class="drawer-body" id="editorBody"></div>
-      <div class="drawer-footer">
-        <div class="drawer-footer-left">
-          <label class="btn btn-sm" style="cursor:pointer;">
-            Import cv.json
-            <input type="file" id="importJsonInput" accept=".json" hidden />
-          </label>
-          <button type="button" class="btn btn-sm btn-danger" id="resetBtn">Reset</button>
-        </div>
-        <button type="button" class="btn btn-primary" id="downloadJsonBtn">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span id="downloadJsonLabel">Download cv.json</span>
-        </button>
-      </div>
-    </aside>
-  </div>
 
   <script src="app.js" defer></script>
 </body>

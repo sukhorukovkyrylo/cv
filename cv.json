@@ -5,12 +5,11 @@
     "phone": "+380 96 974 72 56",
     "telegram": "kqueney",
     "github": "https://github.com/sukhorukovkyrylo",
-    "codeforces": "",
+    "codeforces": "https://codeforces.com/profile/kqueney",
     "linkedin": ""
   },
   "ua": {
     "ui": {
-      "sourceTag": "Джерело даних: cv.json",
       "interests": "Академічні та дослідницькі інтереси",
       "education": "Освіта",
       "scholarships": "Гранти та стипендії",
@@ -24,13 +23,7 @@
       "searchPlaceholder": "Пошук відзнак...",
       "copied": "Скопійовано",
       "themeBtn": "Тема",
-      "printBtn": "PDF / Друк",
-      "editBtn": "Генератор CV",
-      "drawerTitle": "CV Generator (Редактор cv.json)",
-      "drawerSubtitle": "Змінюйте дані для поточної мови та завантажте оновлений файл cv.json",
-      "downloadJson": "Завантажити cv.json",
-      "reloadFromFile": "Скинути до cv.json",
-      "footerNote": "Дані завантажуються з cv.json • Розділена архітектура (HTML / CSS / JS / JSON)"
+      "printBtn": "PDF / Друк"
     },
     "profile": {
       "name": "Кирило Сухоруков",
@@ -39,7 +32,6 @@
     },
     "interests": [
       "Алгоритми та структури даних",
-      "Комбінаторна оптимізація",
       "Дискретна математика",
       "Теорія чисел",
       "Штучний інтелект та машинне навчання",
@@ -124,6 +116,30 @@
         "badge": "Фіналіст",
         "badgeType": "honor",
         "category": "olympiad"
+      },
+      {
+        "title": "1 місце, Обласна олімпіада з математики",
+        "subtitle": "II етап, Дніпропетровська область, 11 клас",
+        "period": "Січ 2026",
+        "badge": "1 місце",
+        "badgeType": "gold",
+        "category": "olympiad"
+      },
+      {
+        "title": "3 місце, Обласна олімпіада з фізики",
+        "subtitle": "II етап, Дніпропетровська область, 11 клас",
+        "period": "Січ 2026",
+        "badge": "3 місце",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "1 місце, Обласна олімпіада з інформатики",
+        "subtitle": "II етап, Дніпропетровська область, 11 клас",
+        "period": "Гру 2025",
+        "badge": "1 місце",
+        "badgeType": "gold",
+        "category": "olympiad"
       }
     ],
     "experience": [
@@ -174,7 +190,6 @@
   },
   "en": {
     "ui": {
-      "sourceTag": "Data source: cv.json",
       "interests": "Academic & Research Interests",
       "education": "Education",
       "scholarships": "Scholarships & Grants",
@@ -188,13 +203,7 @@
       "searchPlaceholder": "Search awards...",
       "copied": "Copied",
       "themeBtn": "Theme",
-      "printBtn": "PDF / Print",
-      "editBtn": "CV Generator",
-      "drawerTitle": "CV Generator (cv.json Editor)",
-      "drawerSubtitle": "Edit fields for the active language and export an updated cv.json file",
-      "downloadJson": "Download cv.json",
-      "reloadFromFile": "Reset to cv.json",
-      "footerNote": "Powered by cv.json • Decoupled Architecture (HTML / CSS / JS / JSON)"
+      "printBtn": "PDF / Print"
     },
     "profile": {
       "name": "Kyrylo Sukhorukov",
@@ -203,7 +212,6 @@
     },
     "interests": [
       "Algorithms & Data Structures",
-      "Combinatorial Optimization",
       "Discrete Mathematics",
       "Number Theory",
       "Artificial Intelligence & Machine Learning",
@@ -287,6 +295,30 @@
         "period": "Mar 2026",
         "badge": "Finalist",
         "badgeType": "honor",
+        "category": "olympiad"
+      },
+      {
+        "title": "1st Place, Dnipropetrovsk Oblast Olympiad in Mathematics",
+        "subtitle": "Second stage (regional), Grade 11",
+        "period": "Jan 2026",
+        "badge": "1st Place",
+        "badgeType": "gold",
+        "category": "olympiad"
+      },
+      {
+        "title": "3rd Place, Dnipropetrovsk Oblast Olympiad in Physics",
+        "subtitle": "Second stage (regional), Grade 11",
+        "period": "Jan 2026",
+        "badge": "3rd Place",
+        "badgeType": "bronze",
+        "category": "olympiad"
+      },
+      {
+        "title": "1st Place, Dnipropetrovsk Oblast Olympiad in Informatics",
+        "subtitle": "Second stage (regional), Grade 11",
+        "period": "Dec 2025",
+        "badge": "1st Place",
+        "badgeType": "gold",
         "category": "olympiad"
       }
     ],
