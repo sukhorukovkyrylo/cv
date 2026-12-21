@@ -19,15 +19,15 @@
           <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
         <button type="button" class="btn" id="themeBtn" title="Toggle Theme">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
           <span id="themeLabel">Theme</span>
         </button>
         <button type="button" class="btn" id="vcardBtn" title="Download Contact Card">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           <span>vCard</span>
         </button>
         <button type="button" class="btn btn-primary" id="printBtn" title="Export clean A4 PDF">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           <span id="printLabel">PDF / Print</span>
         </button>
       </div>
@@ -39,8 +39,41 @@
     <article class="cv-sheet" id="cvRoot"></article>
   </main>
 
+  <!-- Proof Preview Modal / Lightbox -->
+  <div class="modal-backdrop no-print" id="proofModal" role="dialog" aria-modal="true" aria-labelledby="proofModalTitle" hidden>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3 class="modal-title" id="proofModalTitle"></h3>
+          <span class="modal-counter" id="proofModalCounter" hidden></span>
+        </div>
+        <div class="modal-header-actions">
+          <a class="btn btn-sm" id="proofOpenBtn" href="#" target="_blank" rel="noopener noreferrer">
+            <span id="proofOpenLabel">Open</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+          <a class="btn btn-sm" id="proofDownloadBtn" href="#" download>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span id="proofDownloadLabel">Download</span>
+          </a>
+          <button type="button" class="btn btn-sm btn-icon" id="proofCloseBtn" aria-label="Close">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="proofModalBody"></div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-sm" id="proofPrevBtn" hidden>‹ <span id="proofPrevLabel">Previous</span></button>
+        <p class="modal-caption" id="proofModalCaption"></p>
+        <button type="button" class="btn btn-sm" id="proofNextBtn" hidden><span id="proofNextLabel">Next</span> ›</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
-  <div class="toast" id="toast"></div>
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js" defer></script>
 </body>

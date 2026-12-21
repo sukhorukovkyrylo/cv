@@ -22,8 +22,18 @@
       "filterOlympiad": "Олімпіади",
       "searchPlaceholder": "Пошук відзнак...",
       "copied": "Скопійовано",
+      "copyFail": "Не вдалося скопіювати",
       "themeBtn": "Тема",
-      "printBtn": "PDF / Друк"
+      "printBtn": "PDF / Друк",
+      "openNewTab": "Відкрити",
+      "download": "Завантажити",
+      "close": "Закрити",
+      "prev": "Попередній",
+      "next": "Наступний",
+      "pdfMobileHint": "Якщо PDF не відображається всередині вікна на мобільному пристрої, натисніть «Відкрити» або «Завантажити».",
+      "proofFooter": "Додаткові офіційні документи (витяг НМТ, додаток до атестата, лист про грант, рекомендації) надаються за запитом.",
+      "requestSubjectPrefix": "Запит документа для верифікації CV",
+      "noMatches": "За вашим фільтром відзнак не знайдено."
     },
     "profile": {
       "name": "Кирило Сухоруков",
@@ -48,19 +58,41 @@
         "institution": "Ліцей (м. Дніпро, Україна)",
         "degree": "Повна загальна середня освіта",
         "period": "Випуск: Чер 2026",
-        "details": "Середній бал атестата: 4.4 / 5.0; результати НМТ: Математика — 200/200."
+        "details": "Середній бал атестата: 4.4 / 5.0; результати НМТ: Математика — 200/200.",
+        "proofs": [
+          {
+            "label": "Витяг НМТ та атестат — за запитом",
+            "type": "request",
+            "subject": "NMT 200/200 & High School Transcript"
+          }
+        ]
       }
     ],
     "scholarships": [
       {
         "title": "Грант Благодійного фонду Київської Школи Економіки",
         "period": "Вер 2026 – Чер 2030",
-        "description": "Повне покриття навчання (1–4 курси) та часткове покриття проживання за високі академічні й олімпіадні досягнення."
+        "description": "Повне покриття вартості навчання (100%, з можливістю щорічного продовження) та часткове покриття проживання за високі академічні й олімпіадні досягнення.",
+        "proofs": [
+          {
+            "label": "Підтвердження гранту — за запитом",
+            "type": "request",
+            "subject": "KSE Charitable Foundation Grant Letter"
+          }
+        ]
       },
       {
         "title": "Стипендія Фонду Президента України",
         "period": "Вер 2026 – Сер 2027",
-        "description": "Персональна академічна стипендія за призові місця на всеукраїнських учнівських олімпіадах."
+        "description": "Персональна академічна стипендія за призові місця на всеукраїнських учнівських олімпіадах (Наказ МОН України № 1640 від 24.09.2026).",
+        "proofs": [
+          {
+            "label": "Витяг з наказу МОН № 1640 (PDF)",
+            "type": "pdf",
+            "url": "src/Presidential_Scholarship_Excerpt.pdf",
+            "caption": "Витяг з Наказу МОН України № 1640 від 24.09.2026 (розділ III, рядок № 32, стор. 17 додатка — олімпіада з інформатики, диплом III ступеня). Дані інших стипендіатів і дату народження приховано з міркувань конфіденційності."
+          }
+        ]
       },
       {
         "title": "Обласна стипендія Дніпропетровської області",
@@ -71,51 +103,105 @@
     "awards": [
       {
         "title": "Почесна відзнака (Honorable Mention), півфінал першості світу ICPC SEERC",
-        "subtitle": "Регіональний етап по Південно-Східній Європі; учасник фіналу України з ICPC",
+        "subtitle": "11–13 грудня 2026 • Регіональний етап по Південно-Східній Європі; учасник фіналу України з ICPC",
         "period": "Гру 2026",
         "badge": "Honorable Mention",
         "badgeType": "honor",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Сертифікат ICPC (PDF)",
+            "type": "pdf",
+            "url": "src/2026-12-ICPC Southeastern Europe RC-Kyrylo Sukhorukov-HONORABLE.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Southeastern Europe Regional Contest (11–13 December 2026), Honorable Mention."
+          }
+        ]
       },
       {
-        "title": "Срібна медаль, 1/4 фіналу першості світу ICPC (Україна, Північ)",
-        "subtitle": "Регіональний чвертьфінал студентської першості світу зі спортивного програмування",
-        "period": "Жов 2026",
+        "title": "Срібна медаль, 1/4 фіналу першості світу ICPC (Ukraine Collegiate Programming Contest)",
+        "subtitle": "24 жовтня 2026 • Чвертьфінальний етап студентської першості світу зі спортивного програмування",
+        "period": "24 Жов 2026",
         "badge": "Срібло",
         "badgeType": "silver",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Сертифікат ICPC (PDF)",
+            "type": "pdf",
+            "url": "src/2026-10-ICPC Ukraine-Kyrylo Sukhorukov-MEDAL.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Ukraine Collegiate Programming Contest (24 October 2026, 1/4 Final), Silver."
+          }
+        ]
       },
       {
-        "title": "Срібна медаль, 1/8 фіналу першості світу ICPC (Україна, м. Київ)",
-        "subtitle": "Кваліфікаційний етап студентської першості світу зі спортивного програмування",
-        "period": "Жов 2026",
+        "title": "Срібна медаль, 1/8 фіналу першості світу ICPC (Northern Ukraine Contest)",
+        "subtitle": "03 жовтня 2026 • 1/8 фіналу студентської першості світу зі спортивного програмування",
+        "period": "03 Жов 2026",
         "badge": "Срібло",
         "badgeType": "silver",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Сертифікат ICPC (PDF)",
+            "type": "pdf",
+            "url": "src/2026-10-ICPC Northern Ukraine-Kyrylo Sukhorukov-MEDAL.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Northern Ukraine Contest (03 October 2026, 1/8 Final), Silver."
+          }
+        ]
       },
       {
         "title": "Бронзова медаль, Всеукраїнська олімпіада з інформатики",
-        "subtitle": "Фінальний (державний) етап, 11 клас",
+        "subtitle": "Фінальний (державний) етап, 11 клас • м. Луцьк (06–10 травня 2026)",
         "period": "Тра 2026",
         "badge": "Бронза",
         "badgeType": "bronze",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "Диплом III ступеня",
+            "type": "image",
+            "url": "src/Ukrainian_Olympiad_Informatics.jpg",
+            "caption": "Диплом переможця III ступеня № 09-0209 — III етап Всеукраїнської учнівської олімпіади з інформатики (06–10 травня 2026, м. Луцьк)."
+          },
+          {
+            "label": "Фото медалі",
+            "type": "image",
+            "url": "src/Ukrainian_Olympiad_Informatics_Medal.jpg",
+            "caption": "Бронзова медаль і диплом Всеукраїнської учнівської олімпіади з інформатики (2025–2026)."
+          }
+        ]
       },
       {
         "title": "Бронзова медаль, Олімпіада Київської Школи Економіки зі спортивного програмування",
-        "subtitle": "Відкрита олімпіада KSE з алгоритмічного програмування",
+        "subtitle": "Відкрита олімпіада KSE з алгоритмічного програмування • м. Київ (03 травня 2026)",
         "period": "Тра 2026",
         "badge": "Бронза",
         "badgeType": "bronze",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "Диплом і медаль",
+            "type": "image",
+            "url": "src/KSE_OLympiad_Certificate.jpg",
+            "caption": "Диплом за III місце та бронзова медаль — Олімпіада KSE зі спортивного програмування (03 травня 2026, м. Київ)."
+          }
+        ]
       },
       {
         "title": "Фіналіст Всеукраїнської олімпіади з математики",
-        "subtitle": "Учасник фінального (державного) етапу, 11 клас",
+        "subtitle": "Учасник фінального (державного) етапу, 11 клас • м. Луцьк (16–20 березня 2026)",
         "period": "Бер 2026",
         "badge": "Фіналіст",
         "badgeType": "honor",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "Диплом учасника",
+            "type": "image",
+            "url": "src/MathematicsOlympiad.jpg",
+            "caption": "Диплом учасника № 14-0349 — III етап Всеукраїнської учнівської олімпіади з математики (16–20 березня 2026, м. Луцьк)."
+          }
+        ]
       },
       {
         "title": "1 місце, Обласна олімпіада з математики",
@@ -202,8 +288,18 @@
       "filterOlympiad": "Olympiads",
       "searchPlaceholder": "Search awards...",
       "copied": "Copied",
+      "copyFail": "Copy unavailable",
       "themeBtn": "Theme",
-      "printBtn": "PDF / Print"
+      "printBtn": "PDF / Print",
+      "openNewTab": "Open",
+      "download": "Download",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "pdfMobileHint": "If the inline PDF preview doesn't render on your mobile browser, tap Open or Download.",
+      "proofFooter": "Additional official documents (NMT score extract, high school transcript, grant award letter, references) are available upon request.",
+      "requestSubjectPrefix": "CV Verification Document Request",
+      "noMatches": "No awards match the current filter."
     },
     "profile": {
       "name": "Kyrylo Sukhorukov",
@@ -228,19 +324,41 @@
         "institution": "High School / Lyceum (Dnipro, Ukraine)",
         "degree": "Complete General Secondary Education",
         "period": "Graduated Jun 2026",
-        "details": "Cumulative GPA: 4.4 / 5.0; Ukrainian National Multi-Subject Test (NMT): Mathematics — 200/200."
+        "details": "Cumulative GPA: 4.4 / 5.0; Ukrainian National Multi-Subject Test (NMT): Mathematics — 200/200.",
+        "proofs": [
+          {
+            "label": "NMT & transcript on request",
+            "type": "request",
+            "subject": "NMT 200/200 & High School Transcript"
+          }
+        ]
       }
     ],
     "scholarships": [
       {
         "title": "KSE Charitable Foundation Full Merit Grant",
         "period": "Sep 2026 – Jun 2030",
-        "description": "Awarded 100% tuition coverage for all four years of undergraduate study and partial housing support based on academic and olympiad excellence."
+        "description": "Awarded 100% tuition coverage (renewable annually) and partial housing support based on academic and olympiad excellence.",
+        "proofs": [
+          {
+            "label": "Grant letter on request",
+            "type": "request",
+            "subject": "KSE Charitable Foundation Grant Letter"
+          }
+        ]
       },
       {
         "title": "Presidential Fund of Ukraine Scholarship",
         "period": "Sep 2026 – Aug 2027",
-        "description": "Merit-based national scholarship awarded for top performance at All-Ukrainian academic olympiads."
+        "description": "Merit-based national scholarship awarded for top performance at All-Ukrainian academic olympiads (MOE Order No. 1640, 24 Sep 2026).",
+        "proofs": [
+          {
+            "label": "MOE Order No. 1640 Excerpt (PDF)",
+            "type": "pdf",
+            "url": "src/Presidential_Scholarship_Excerpt.pdf",
+            "caption": "Excerpt from Ministry of Education and Science of Ukraine Order No. 1640 (24.09.2026) — Section III, row #32 (p. 17 of annex; All-Ukrainian Olympiad in Informatics, 3rd Degree). Other recipients and birthdate redacted for privacy."
+          }
+        ]
       },
       {
         "title": "Dnipropetrovsk Regional Academic Scholarship",
@@ -251,51 +369,105 @@
     "awards": [
       {
         "title": "Honorable Mention, ICPC Southeastern European Regional Contest (SEERC)",
-        "subtitle": "Regional semifinals; also qualified for and competed in the ICPC Ukrainian National Final",
+        "subtitle": "11–13 December 2026 • Regional semifinals; also competed in the ICPC Ukrainian National Final",
         "period": "Dec 2026",
         "badge": "Honorable Mention",
         "badgeType": "honor",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Certificate (PDF)",
+            "type": "pdf",
+            "url": "src/2026-12-ICPC Southeastern Europe RC-Kyrylo Sukhorukov-HONORABLE.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Southeastern Europe Regional Contest (11–13 December 2026), Honorable Mention."
+          }
+        ]
       },
       {
-        "title": "Silver Medal, ICPC Northern Ukraine Quarterfinals (1/4 Final)",
-        "subtitle": "International Collegiate Programming Contest regional quarterfinals",
-        "period": "Oct 2026",
+        "title": "Silver Medal, 1/4 Final — ICPC Ukraine Collegiate Programming Contest",
+        "subtitle": "24 October 2026 • International Collegiate Programming Contest quarterfinal stage",
+        "period": "24 Oct 2026",
         "badge": "Silver",
         "badgeType": "silver",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Certificate (PDF)",
+            "type": "pdf",
+            "url": "src/2026-10-ICPC Ukraine-Kyrylo Sukhorukov-MEDAL.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Ukraine Collegiate Programming Contest (24 October 2026, 1/4 Final), Silver."
+          }
+        ]
       },
       {
-        "title": "Silver Medal, ICPC Ukraine Qualification Round (1/8 Final, Kyiv)",
-        "subtitle": "International Collegiate Programming Contest regional qualification stage",
-        "period": "Oct 2026",
+        "title": "Silver Medal, 1/8 Final — ICPC Northern Ukraine Contest",
+        "subtitle": "03 October 2026 • International Collegiate Programming Contest 1/8 final regional stage",
+        "period": "03 Oct 2026",
         "badge": "Silver",
         "badgeType": "silver",
-        "category": "icpc"
+        "category": "icpc",
+        "proofs": [
+          {
+            "label": "Certificate (PDF)",
+            "type": "pdf",
+            "url": "src/2026-10-ICPC Northern Ukraine-Kyrylo Sukhorukov-MEDAL.pdf",
+            "caption": "Official ICPC Certificate of Achievement — The 2026 ICPC Northern Ukraine Contest (03 October 2026, 1/8 Final), Silver."
+          }
+        ]
       },
       {
         "title": "Bronze Medal, All-Ukrainian Olympiad in Informatics",
-        "subtitle": "National Final Stage (Grade 11)",
+        "subtitle": "National Final Stage (Grade 11) • Lutsk (06–10 May 2026)",
         "period": "May 2026",
         "badge": "Bronze",
         "badgeType": "bronze",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "3rd-Degree Diploma",
+            "type": "image",
+            "url": "src/Ukrainian_Olympiad_Informatics.jpg",
+            "caption": "Diploma No. 09-0209 (3rd Degree) — National Final Stage, All-Ukrainian Olympiad in Informatics (06–10 May 2026, Lutsk, Ukrainian original)."
+          },
+          {
+            "label": "Medal photo",
+            "type": "image",
+            "url": "src/Ukrainian_Olympiad_Informatics_Medal.jpg",
+            "caption": "Bronze medal and diploma photo — All-Ukrainian Olympiad in Informatics (2025–2026)."
+          }
+        ]
       },
       {
         "title": "Bronze Medal, KSE Competitive Programming Olympiad",
-        "subtitle": "Kyiv School of Economics open algorithmic programming competition",
+        "subtitle": "Kyiv School of Economics open algorithmic programming competition • Kyiv (03 May 2026)",
         "period": "May 2026",
         "badge": "Bronze",
         "badgeType": "bronze",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "Diploma & medal",
+            "type": "image",
+            "url": "src/KSE_OLympiad_Certificate.jpg",
+            "caption": "3rd Place Diploma and bronze medal — KSE Competitive Programming Olympiad (03 May 2026, Kyiv, Ukrainian original)."
+          }
+        ]
       },
       {
         "title": "National Finalist, All-Ukrainian Olympiad in Mathematics",
-        "subtitle": "Participant in the National Final Stage (Grade 11)",
+        "subtitle": "Participant in the National Final Stage (Grade 11) • Lutsk (16–20 Mar 2026)",
         "period": "Mar 2026",
         "badge": "Finalist",
         "badgeType": "honor",
-        "category": "olympiad"
+        "category": "olympiad",
+        "proofs": [
+          {
+            "label": "Certificate",
+            "type": "image",
+            "url": "src/MathematicsOlympiad.jpg",
+            "caption": "Participant Certificate No. 14-0349 — National Final Stage, All-Ukrainian Olympiad in Mathematics (16–20 March 2026, Lutsk, Ukrainian original)."
+          }
+        ]
       },
       {
         "title": "1st Place, Dnipropetrovsk Oblast Olympiad in Mathematics",
